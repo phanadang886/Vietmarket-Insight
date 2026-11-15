@@ -1,0 +1,25 @@
+{
+  "dataset_version": "1.0.0",
+  "built_on": "2026-11-14",
+  "administrative_model": "post-2025 (Resolution 202/2025/QH15) - 34 provinces, 3321 wards",
+  "layers": 15,
+  "provinces": 34,
+  "wards": 3321,
+  "sources": [
+    "Cục Thống kê (provincial statistics offices)",
+    "Cục Đường thủy nội địa & đường biển, CAM, Ministry of Transport, provincial portals",
+    "Derived (population / area)",
+    "GSO - Khảo sát mức sống dân cư 2025 (14/34 published) + derived estimate for the rest",
+    "Nghị quyết 202/2025/QH15",
+    "Nghị quyết 202/2025/QH15 + vietmap-company/vietnam_administrative_address",
+    "VCCI - Báo cáo Kinh tế tư nhân Việt Nam 2025 (PCI 2025), hồ sơ 34 tỉnh",
+    "VCCI - PCI 2025, hồ sơ 34 tỉnh",
+    "VECOM - Chỉ số Thương mại điện tử Việt Nam 2025 (Figure 34 + Annex 1)",
+    "VECOM EBI 2025, Annex 1",
+    "VECOM EBI 2025, Annex 1 (population-weighted to the 34 new provinces)",
+    "VECOM EBI 2025, Figures 31-33",
+    "VECOM, Google/Temasek/Bain e-Conomy SEA, Metric, retail audits + analyst field notes",
+    "thanglequoc/vietnamese-provinces-database (derived from sapnhap.bando.com.vn)",
+    "thanglequoc/vietnamese-provinces-database (derived from sapnhap.bando.com.vn, MoET/MAE)"
+  ]
+}

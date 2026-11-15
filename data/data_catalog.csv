@@ -1,0 +1,16 @@
+﻿layer_id,dataset,path,format,source,vintage,refresh_cycle,licence,coverage,quality
+L1,Administrative boundaries (province),data/geo/provinces_34.geojson,Vector (GeoJSON),"thanglequoc/vietnamese-provinces-database (derived from sapnhap.bando.com.vn, MoET/MAE)",2026-03,on change of resolution,Open data / CC-BY 4.0,34 features,Exact
+L1b,Administrative boundaries (ward/commune),data/geo/wards/<code>.geojson,Vector (GeoJSON),thanglequoc/vietnamese-provinces-database (derived from sapnhap.bando.com.vn),2026-03,on change of resolution,Open data / CC-BY 4.0,"3,321 features",Exact
+L2,Population 2025 (province),provinces_34.csv:population_2025,Table,Nghị quyết 202/2025/QH15; Công văn 2896/BNV-CQĐP 2025,2025,annual,Public,34 rows,Official
+L2b,Population density,provinces_34.csv:population_density_per_km2,Table,Derived (population / area),2025,annual,Public,34 rows,Derived
+L3,GRDP 2024 and per-capita GRDP,provinces_34.csv:grdp_2024_billion_vnd,Table,Cục Thống kê (provincial statistics offices),2024,annual,Public,34 rows,Official
+L3b,GRDP growth 2025 (%),provinces_34.csv:grdp_growth_2025_pct,Table,"VCCI - Báo cáo Kinh tế tư nhân Việt Nam 2025 (PCI 2025), hồ sơ 34 tỉnh",2025,annual,Public,34 rows,Official
+L4,Average monthly income 2025,provinces_34.csv:income_musd_per_month,Table,GSO - Khảo sát mức sống dân cư 2025 (14/34 published) + derived estimate for the rest,2025,annual,Public,34 rows,Official (14) / Estimated (20)
+L4b,Average monthly income 2023 (baseline),provinces_34.csv:income_2023_musd_per_month,Table,"VECOM EBI 2025, Annex 1 (population-weighted to the 34 new provinces)",2023,annual,Public,34 rows,Derived (weighted)
+L5,E-commerce readiness (EBI 2025),provinces_34.csv:ebi_2025_score,Table,VECOM - Chỉ số Thương mại điện tử Việt Nam 2025 (Figure 34 + Annex 1),2025,annual,Public,34 rows,Derived (population-weighted from 63)
+L5b,E-commerce components (infra / B2C / B2B),"provinces_34.csv:ebi_infra_score,ebi_b2c_score,ebi_b2b_score",Table,"VECOM EBI 2025, Figures 31-33",2025,annual,Public,34 rows,Derived (weighted)
+L6,Business environment (PCI 2025),"provinces_34.csv:pci_cstp01..09,env_index_0_10",Table,"VCCI - PCI 2025, hồ sơ 34 tỉnh",2025,annual,Public,34 rows,Official
+L7,Logistics infrastructure (ports / airports / industrial zones),"provinces_34.csv:ports,airports,industrial_zones",Table,"Cục Đường thủy nội địa & đường biển, CAM, Ministry of Transport, provincial portals",2026,semi-annual,Public,34 rows,Curated
+L8,Enterprise density 2023,provinces_34.csv:enterprises_per_1000_2023,Table,"VECOM EBI 2025, Annex 1",2023,annual,Public,34 rows,Derived (weighted)
+L9,Customer needs & wants insights,data/curated/insights_fnb.csv,Table,"VECOM, Google/Temasek/Bain e-Conomy SEA, Metric, retail audits + analyst field notes",2024-2026,quarterly,Mixed (public + analyst),40+ records,Analyst-curated
+L10,Legacy -> post-2025 administrative mapping,data/mapping_63_to_34.csv,Table,Nghị quyết 202/2025/QH15 + vietmap-company/vietnam_administrative_address,2025,on change of resolution,CC-BY / public,63 -> 34,Official + open data

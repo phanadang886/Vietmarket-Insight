@@ -1,0 +1,25 @@
+# --- python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- streamlit ---
+.streamlit/secrets.toml
+
+# --- data cache (regenerable with scripts/fetch_*.py) ---
+# keep the small logs, drop the large downloads if the repo gets heavy:
+data/raw/*.zip
+data/raw/*.pdf
+
+# --- output artefacts that are regenerated from the scripts ---
+# docs/figures/*.png
+# docs/screenshots/*.png
+
+# --- customer responses contain personal research data: never commit them ---
+data/customer_responses.csv
+
+# --- office / os ---
+.DS_Store
+Thumbs.db
+~$*
