@@ -27,7 +27,20 @@ The full assignment document is in **[`docs/report.md`](docs/report.md)**.
 
 ---
 
-## Quick start
+## Quick start (thành viên nhóm)
+
+Repo: <https://github.com/phanadang886/Vietmarket-Insight>
+
+```powershell
+git clone https://github.com/phanadang886/Vietmarket-Insight.git
+cd Vietmarket-Insight
+py -3.12 -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m streamlit run app.py          # http://localhost:8501
+```
+
+Chạy lại lần sau chỉ cần 3 dòng cuối. Nếu `py -3.12` không có, dùng `python -m venv .venv`.
 
 ```bash
 pip install -r requirements.txt
